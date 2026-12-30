@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Class Notes</title>
+    </head>
+    <body>
+        <h1> Class Notes </h1>
+        <h2>Week 1: Introduction to HTML5</h2>
+        <h3> Resources: </h3>
+            <ol>
+                <li>https://learn.shayhowe.com/html-css/</li>
+                <li>https://www.w3schools.com/html/</li>
+                <li> Lecture HTML Codes: html files discussed in the lecture videos</liL>
+            </ol>
+        <h3>Lesson Notes: </h3>
+        <p> <strong>HTML: Hyper Text Markup Language. </strong> <ul><li>Markeup Langauges
+            are not like programming languages (where you use logics) but they use tags to 
+            annotate documents.</li>
+            <li>.html files are opened in Browsers. Browsers know how to present the 
+                contents of the .html file. It can also be utlized by screen readers and other special ways
+                that makes the accessibility easier.
+            </li>
+            <li>
+                Tags are used to indicate which part of your file is the header, an image, a link, etc... 
+                These are called elements.  You need to mark the start and end of each element.
+            </li>
+            <li> <strong>Tag syntax vs Tag Semantics: </strong> Tag syntax includes using bracket, lcosing brackets etc. 
+            but Semantics are making the page esaily searchable and accessible by the reader. Is there a better tag that 
+        conveys the meaning I am trying to get across
+            </li>
+            <li> HTML is intendded to support many content types - images, videos, text, etc.</li>
+            <li>With evolution, we learnt that content and style needs to be separated to maintain the standardization and accessibility. 
+                Content for HTML and CSS for styling.</li>
+            <li>When designers wanted to do soemthing, they wrote ugly codes to push the browser to do them. In order to 
+                eliminate this, new standards were developed to handle new requirements and force browsers to adopt new standards.
+            </li>
+            </ul>
+        </p>
+        <h3>What happens when you type a website on the browser and click enter?</h3>
+        <p>
+            <ul>
+                <li><strong>Client / Server Relationship: </strong>Servers are basically machines ​that hold all the resources, ​and our hope is that they're ​always connected to the network. ​Clients are what we're using. ​</li>
+                <li> ​It's really common to use ​networks such as something called a LAN or a WAN. ​A LAN is a local area network. ​
+                    Sometimes you want to have something larger ​or a wide area network.
+                </li>
+                <li>
+                    A local area network is like your office building. ​A wide area network might be a university ​where you want to be able to share ​servers across multiple buildings. 
+                </li>
+                <li>
+                    The largest wide area network ​is, of course, the Internet. ​
+                </li>
+                <li>
+                     ​Now we get back to that question of, ​what happens when you type something into the URL? ​What you're doing is that you, the client, ​are requesting a web page and ​the server needs to respond with the appropriate files. ​When you type something in, ​this is called the URL. 
+                </li>
+                <li>
+                    Every URL has three parts:
+                    <ol>
+                        <li>the protocol: http, https, ftp - How you want to connect?</li>
+                        <li>the domain: ​which is the server; and then</li>
+                        <li>optionally, document - Most pages are made of up multiple files.</li>
+                    </ol> 
+                </li>
+                <li>
+                    The protocols that most people have seen, ​first one is HTTP, ​the hypertext transfer protocol. ​The second one, HTTPS, ​is the same idea, ​only now we're having a more secure protocol. ​If you're ever connecting to ​a bank or any place where you're putting in passwords, ​make sure that the first thing you ​see in that URL is HTTPS.
+                </li>
+                <li>
+                    The third one is called the file transfer protocol, ​and it's a little bit different. ​When you see HTTP, ​it's expecting that you're going to ​give back and forth HTML5 code. With FTP, it could be any type of file.
+                </li>
+                <li>
+                    <strong>Top Level Domain Names (.edu, .com, .lu): </strong>These are defined by ICAAN. Their job is to go in and decide which types ​of organizations qualify for different domains.
+                </li>
+                <li>
+                    <strong>Domain Names(Google.com, umich.edu): </strong>A domain name is the human-readable address for a website or email service (like mozilla.org) that translates into a numeric IP address behind the scenes
+                </li>
+                <li>
+                    <strong>Internet Protocol V6 (IPv6): </strong>is the communication protocol that identifies computers on a network.
+                </li>
+                <li>
+                    Every computer has a unique IP address <em>xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx</em> where 'x' can have 16 different values. <strong><em>These can represent over 300 trillion unique combinations.</em></strong>
+                </li>
+                <li>
+                    Luckily for us, we don't have to remember this long address, we can remember the domain names and the <stong>DNS (Domain Name Server)</stong> will lookup the IP address based on the URL you type in. 
+                </li>
+                <li>
+                    <strong>Documents: </strong>URLs can specify a specific document with slashes.Example - https://www.google.com/maps. If we don't put a document, then it returns the default document. Usually iti s called <strong>index.html</strong>.
+                </li>
+                <li>
+                    <strong><em>The Request:</em></strong> Once the IP address is determined by DNS,the browser creates an <em>HTTP request</em>. <strong>Lots of hidden information in this request - <em>header, cookies, form data, etc.</em></strong>
+                </li>
+                <li>
+                    <strong>IMPORTANT: </strong> <em>The server returns <strong>files</strong> and not webpages</em>. It is upto the browser what to do with those files.
+                </li>
+                <li>
+                    If the server can't fulfill the request, it will send back files with error codes: 404 (file not found), 500 (server is down), etc.
+                </li>
+                <li>
+                    When people (including myself) refer to a web page it is often more than just a single html file. So don't ever forget that any page can be made up of multiple files. In this course we will focus on single files.
+                </li>
+                <li>
+                    <strong><em>It is rare that a single file is ever returned but it is possible. If you want to see the files that are returned, you can use the Inspect Element tool in Chrome or the developer tools from other browsers.</em></strong>
+                </li>
+                <li>
+                    Remember ther eis a difference between <strong><em>file and documents</em></strong> here.
+                </li>
+            
+            
+            </ul>
+        </p>
+        <h3>Tools and Tips</h3>
+        <h4>Different Browsers</h4>
+        
+        <p>
+            Alwasy test your site in different browsers.
+            <ul>Comparison of Browsers: https://www.techradar.com/best/browser</ul>
+        </p>
+        <h3>Other Notes</h3>
+        <p>
+            <ol>
+                <li>
+                    Decide on naming conventions:
+                    <ul>
+                        <li>
+                            dash-names; Sathya-Narayanan-Resume
+                        </li>
+                        <li>
+                            CamelCase; SathyaNarayananResume
+                        </li>
+                    </ul>                    
+                </li>
+                <li>
+                    No Spaces, Consistent Capitalization
+                </li>
+                <li>
+                    When we open a blank .html file in VS Code, just type: ! and then press tab. It gives a starter code.
+                </li>
+                <li>
+                    <strong>When I open a .html file in my laptop, we use <strong><em>"file"</em></strong> protocol.</strong>
+                </li>
+                <li>
+                    <strong>Liver Server Extension in VS Code:</strong> Will let you see the changes you make live in the server, Click on 'Go live option at the bottom of the VS code.'
+                </li>
+            </ol>
+        </p>
+        <h3>Acronyms: </h3>
+        <dl>
+            <dt>URL</dt><dd>Uniform Resource Locator</dd>
+            <dt>HTTP</dt><dd>Hyper Text Transfer Protocol</dd>
+            <dt>HTTPS</dt><dd>Safe Hyper Text Transfer Protocol</dd>
+            <dt>FTP</dt><dd>File Transfer Protocol</dd>
+            <dt>IP</dt><dd>Internet Protocol</dd>
+            <ft>DNS</ft><dd>Domain Name Server</dd>
+
+        </dl>
+    </body>
+</html>
