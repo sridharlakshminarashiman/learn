@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
+        <meta charset="UTF-8">
         <title> Class Notes</title>
     </head>
     <body>
@@ -10,7 +11,7 @@
             <ol>
                 <li>https://learn.shayhowe.com/html-css/</li>
                 <li>https://www.w3schools.com/html/</li>
-                <li> Lecture HTML Codes: html files discussed in the lecture videos</liL>
+                <li> Lecture HTML Codes: html files discussed in the lecture videos</li>
             </ol>
         <h3>Lesson Notes: </h3>
         <p> <strong>HTML: Hyper Text Markup Language. </strong> <ul><li>Markeup Langauges
@@ -79,7 +80,7 @@
                     Every computer has a unique IP address <em>xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx</em> where 'x' can have 16 different values. <strong><em>These can represent over 300 trillion unique combinations.</em></strong>
                 </li>
                 <li>
-                    Luckily for us, we don't have to remember this long address, we can remember the domain names and the <stong>DNS (Domain Name Server)</stong> will lookup the IP address based on the URL you type in. 
+                    Luckily for us, we don't have to remember this long address, we can remember the domain names and the <strong>DNS (Domain Name Server)</strong> will lookup the IP address based on the URL you type in. 
                 </li>
                 <li>
                     <strong>Documents: </strong>URLs can specify a specific document with slashes.Example - https://www.google.com/maps. If we don't put a document, then it returns the default document. Usually iti s called <strong>index.html</strong>.
@@ -120,10 +121,10 @@
                     Decide on naming conventions:
                     <ul>
                         <li>
-                            dash-names; Sathya-Narayanan-Resume
+                            dash-names; Vishnu-Narayanan-Resume
                         </li>
                         <li>
-                            CamelCase; SathyaNarayananResume
+                            CamelCase; VishnuNarayananResume
                         </li>
                     </ul>                    
                 </li>
@@ -141,15 +142,101 @@
                 </li>
             </ol>
         </p>
-        <h3>Acronyms: </h3>
-        <dl>
-            <dt>URL</dt><dd>Uniform Resource Locator</dd>
-            <dt>HTTP</dt><dd>Hyper Text Transfer Protocol</dd>
-            <dt>HTTPS</dt><dd>Safe Hyper Text Transfer Protocol</dd>
-            <dt>FTP</dt><dd>File Transfer Protocol</dd>
-            <dt>IP</dt><dd>Internet Protocol</dd>
-            <ft>DNS</ft><dd>Domain Name Server</dd>
 
-        </dl>
+        <h2>Week 2: Structure of a Web Page</h2>
+        <h3>Resource(s):</h3>
+        <ol>
+            <li>https://learn.shayhowe.com/html-css/getting-to-know-html/</li>
+        </ol>
+        <h3>Semantics</h3>
+        <p>
+            <ul>
+                <li>
+                    In order to start building websites, we need to learn a little about which HTML elements are best used to display different types of content. It’s also important to understand how elements are visually displayed on a web page, as well as what different elements mean semantically.
+                </li>
+                <li>
+                    <strong>So what exactly are semantics? </strong>Semantics within HTML is the practice of giving content on the page meaning and structure by using the proper element. Semantic code describes the value of content on a page, regardless of the style or appearance of that content. There are several benefits to using semantic elements, including enabling computers, screen readers, search engines, and other devices to adequately read and understand the content on a web page. Additionally, semantic HTML is easier to manage and work with, as it shows clearly what each piece of content is about.
+                </li>
+                <li>
+                    Before we do that, though, let’s look at two elements— <strong>"div"s and "span"s </strong>(I have removed the angle brackets)—that actually don’t hold any semantic value. They exist for styling purposes only.
+                </li>
+            </ul>
+        </p>
+        <h3>Document Object Model (DOM)</h3>
+        <p>
+            <ul>
+                <li>
+                    Let's talk about writing clean code. Being able to create web pages that can work on as many browsers and devices similarly.
+                </li>
+                <li>
+                    <strong>Basis HTM5's basis, any new feature should be based on HTML, CSS, the DOM, and JavaScript</strong>. DOM provides common tree-like structure that all pages should follow.
+                </li>
+                <li><img src="Picture2.png" alt = "Tree structure and DOM"></li>
+                <li>
+                    <strong>Every tree has 3 parts:</strong> 
+                    <ol>
+                        <li>
+                            <strong>Doctype: </strong>version of the HTML that you will be using. We just have to say "!DOCTYPE html" (inside the angle brackets.)
+                        </li>
+                        <li>
+                            <strong>Head: </strong> metadata. Additional Information by the browsers: 
+                            <ul>
+                                <li>Meta data - langauge, title</li>
+                                <li>Supporting files - JavaScript files, CSS Styling files, Add-ons</li>
+                                <li>Note: Other than title (on the tab), no other metadata is displayed on the web page.</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Body: </strong> Mostly displayable content + additional metadata. This is the bulk of your page. <strong>It is important to write this in a well-formatted (TREE-LIKE) manner.</strong>
+                        </li>
+                    </ol>
+                </li>
+                <li>
+                    In order to validate your code whether it is clean or not in all the browsers because browsers really help us in making them look good <strong>by correcting the ERRORS themselves</strong>. You can do it in validator.w3.org.
+                </li>
+            </ul>
+        </p>
+        <h3>
+            Other HTML Elements
+        </h3>
+        <p>
+            <ol>
+                <li>
+                    <strong>Links: </strong> <a href = "https://www.w3schools.com/html/html_basic.asp"> Reference Hyperlinked</a> The link's destination is specified in the href attribute. Attributes are used to provide additional information about HTML elements.
+                </li>
+                <li>
+                    <strong>Images: </strong><img src = "Picture3.png" alt="Code for entering images in html">
+                </li>
+                <li>
+                    View HTML Source Code: Click CTRL + U in an HTML page, or right-click on the page and select "View Page Source". This will open a new tab containing the HTML source code of the page.
+                </li>
+                <li>
+                    <strong> "header" vs. "head" vs. "h1" through "h6" Elements: </strong> It is easy to confuse the <header> element with the <head> element or the heading elements, <h1> through <h6>. They all have different semantic meanings and should be used according to their meanings. For reference…
+
+                    The <header> element is a structural element that outlines the heading of a segment of a page. It falls within the <body> element.
+
+                    The <head> element is not displayed on a page and is used to outline metadata, including the document title, and links to external files. It falls directly within the <html> element.
+
+                    Heading elements, <h1> through <h6>, are used to designate multiple levels of text headings throughout a page.
+                </li>
+                <li>
+                    Navigation
+The <nav> element identifies a section of major navigational links on a page. The <nav> element should be reserved for primary navigation sections only, such as global navigation, a table of contents, previous/next links, or other noteworthy groups of navigational links.
+
+Most commonly, links included within the <nav> element will link to other pages within the same website or to parts of the same web page. Miscellaneous one-off links should not be wrapped within the "<nav" element; they should use the anchor element, <a>, and the anchor element alone.
+                </li>
+            </ol>
+            
+        </p>
+        
+        <h3>Acronyms: </h3>
+            <dl>
+                <dt>URL</dt><dd>Uniform Resource Locator</dd>
+                <dt>HTTP</dt><dd>Hyper Text Transfer Protocol</dd>
+                <dt>HTTPS</dt><dd>Safe Hyper Text Transfer Protocol</dd>
+                <dt>FTP</dt><dd>File Transfer Protocol</dd>
+                <dt>IP</dt><dd>Internet Protocol</dd>
+                <dt>DNS</dt><dd>Domain Name Server</dd>
+            </dl>
     </body>
 </html>
