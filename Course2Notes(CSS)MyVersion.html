@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Class Notes</title>
+</head>
+<body>
+    <a href="#main-content">Skip to main content</a>
+    <header id="top index">
+        <h1>Course 2: Cascading Style Sheet (Class Notes)</h1>
+        <p>These notes were written by <strong><em>Lakshmi Narashiman S</em></strong>  from the Coursera Course on Introduction to CSS3 by University of Michigan</p>
+        <nav aria-label="Table on Contents">
+            <h2>Contents</h2>
+            <ul>
+                <li>
+                    <a href = "#week-0">Course Outline</a>
+                </li>
+                <li>
+                    <a href = "#week-1">Week 1: Getting Started with Simple Styling</a>
+                    <ul>
+                        <li><a href = "#getting-started-with-coding">Getting Started with Coding</a></li>
+                    </ul>
+                </li>
+
+                <!--Add all the contents here one-by-one-->
+
+                <li>
+                    <a href = "#acronyms">Acronyms</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="course-outline">
+            <h2>Course Outline</h2>
+            <section>
+               <p>
+                Welcome to Introduction to CSS3. CSS stands for Cascading Style Sheets, a method 
+                of styling your HTML documents with various colors, fonts, layouts, and spacing. 
+                But that is just the beginning. You can also do some "cool" stuff such as creating 
+                transitions or adding animations. There are so many things you can do with CSS, 
+                that we focus on the following:
+               </p> 
+               <ul>
+                <li>Rules and syntax (how to write CSS code)</li>
+                <li>Simple styling (fonts, colors, borders)</li>
+                <li>More styling (background images and opacity)</li>
+                <li>Positioning - how to get the different parts of 
+                    your page to go where you want them to go</li>
+                <li>Pseudo-classes - styling things that aren't even there!</li>
+               </ul>
+               <p>
+                Throughout the entire course there will be an emphasis on the importance of 
+                accessibility. Not only will you style your site, but you will test it and other 
+                sites on the POUR accessibility principles to ensure that your styling is enhancing 
+                your site, not putting up unseen roadblocks.
+               </p>
+            </section>
+        </section>
+        <section id= "week-1">
+            <h2>Week 1: Getting Started with Simple Styling</h2>
+            <section id= "week-1-resources">
+
+            </section>
+
+            <section id = "getting-started-with-coding">
+                <h3>Resources: </h3>
+                <ul>
+                    <li><a href= "https://learn.shayhowe.com/html-css/building-your-first-web-page/">Building Your First Webpage</a></li>
+                </ul>
+            </section>
+            <section id="week-1-notes">
+                <h3>Notes - </h3>
+                <ul>
+                    <li>Same html file may look different in different browsers because: 
+                        <ol>
+                            <li>some tags are supported, some aren't in sepcific browsers.</li>
+                            <li>browsers may have different <em>default styles.</em></li>
+                        </ol>
+                    </li>
+                    <h4>In-line Attributes (Inside an HTML element)</h4>
+                    <li>
+                        One way to add style is by directly adding it into the html tags (Because people
+                        wanted to add style but html removed style tags when html was evolving because
+                        the regulators wanted to keep style and content separately). 
+                    </li>
+                    <li>
+                        <strong>How?</strong> By adding <em>Style</em> attribute.
+                        <pre><code>
+&lt;h4 style="color:blue"&gt;Styled Heading&lt;/h4&gt;
+                        </code></pre>
+                        <h4 style= "color:blue">Styled Heading</h4>
+                    </li>
+                    <li>
+                        <strong>However, this still breaks the rule of separating <em>content & style.</em></strong>.
+                        Because if I want to change the color of the font, I will have to change the attributes values 
+                        in the HTML tag.
+                    </li>
+                    <li><strong>Right way of doing style is: <em>CSS</em>.</strong></li>
+                    <li>
+                        CSS defined generic rules that can apply to multiple elements.
+                        <ol>
+                            <li>You need to put down your <em>selector</em>. This selector is basically the element that you want
+                            to style. For example - Heading - h1 or a Paragraph</li>
+                            <li>Then which porperty you want to change, for example - color, background color, fonts, etc. </li>
+                            <li>Then you have to give each property a value, for example - color as blue</li>
+                        </ol>
+                    </li>
+                    <h4>Internal Style Sheet</h4>
+                    <li>We write the rule in the &lt;style&gt; under &lt;head&gt;. We ask browser: Whenever you see a h1 heading, 
+                        change the color to 'Blue' in that page.
+                        <pre><code>
+&lt;style&gt;
+    h1{
+        color:blue;
+    }
+&lt;/style&gt;
+
+<em>Note: brackets and Semicolons are really Important!</em>
+                        </code></pre>
+                    </li>
+                    <li>
+                        <em>/* this is how comments are written */</em> in CSS.
+                        <br>
+                        while you will remember in html it is <em>&lt;!--comments--&gt;</em> in HTML.
+                    </li>
+                    
+                    <li>So, where do we write them in the code? We write them in the <strong>Internal Style Sheet</strong>. 
+                    This is written in inside the &lt;stle&gt; and &lt;/style&gt; tag in the head tag.</li>
+                    <li>Styling is defined within &lt;head&gt;</li>
+                    <li>Rules are defined within &lt;style&gt;</li>
+                    <li><strong>[Important]</strong>Styles are applied to all elements in <strong>that file.</strong></li>
+                    <li>
+                        But when there are 50 or 1000 files and we need consistent file formating. I don't want to open every one
+                        of the file and update the color everytime. Instead, I want to use <strong>External Style Sheet</strong>.
+                    </li>
+                    <h4>External Style Sheet</h4>
+                    <li>
+                        You put the same rules in an external CSS file as we did with the Internal Style sheet except
+                        that we don't use the style tag</li>
+                    <li>
+                        And we link the css external file with the html file within the &lt;head&gt; section.
+                        <pre><code>&lt;link rel="stylesheet" href = "style.css&gt;</code></pre>
+                    </li>
+                    <li><em>rel</em> is relationship in the code above. </li>
+                    <li>Styles are linked to all the elements in all file that links to the style sheet.</li>
+                    <h4>What is Cascading here in CSS?</h4>
+                    <article>
+                        Cascading in CSS means that the browser checks multiple steps before presenting the final version of a webpage
+                        or a website. It first presents the HTML file with whatver plan html is written, then it looks for the external
+                        style sheet (.css file), then it goes and check the internal style sheet, then at last it checks the in-line
+                        html tag attributes. 
+                        <pre>HTML File (Default)-> External Style Sheet -> Internal Style Sheet -> Inline HTML Attibutes</pre>
+                        
+                        Therefore, it is generally advised not to use the inline styling because it nullifies the common style conventions.
+                        Question - What if one selector is defined in two external files? 
+                        <ul>
+                            <li>The rules from the most recent file have <strong>precedence</strong></li>. By recent here, we mean the last file
+                            we mentioned in the head section of the html document. So if we have 1>2>3 then, 3rd one will be selected.
+                        </ul>
+                    </article>
+
+                </ul>
+            </section>
+
+        </section>
+
+
+
+
+
+
+
+        <section id="acronyms">
+            <h2>Acronyms</h2>
+            <ul>
+                <li><strong>CSS: </strong> Cascading Style Sheets</li>
+            </ul>
+        </section>
+
+    </main>
+    
+    <footer>
+
+    </footer>
+
+</body>
+</html>
