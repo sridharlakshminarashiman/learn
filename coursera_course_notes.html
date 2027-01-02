@@ -1,242 +1,500 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title> Class Notes</title>
-    </head>
-    <body>
-        <h1> Class Notes </h1>
-        <h2>Week 1: Introduction to HTML5</h2>
-        <h3> Resources: </h3>
-            <ol>
-                <li>https://learn.shayhowe.com/html-css/</li>
-                <li>https://www.w3schools.com/html/</li>
-                <li> Lecture HTML Codes: html files discussed in the lecture videos</li>
-            </ol>
-        <h3>Lesson Notes: </h3>
-        <p> <strong>HTML: Hyper Text Markup Language. </strong> <ul><li>Markeup Langauges
-            are not like programming languages (where you use logics) but they use tags to 
-            annotate documents.</li>
-            <li>.html files are opened in Browsers. Browsers know how to present the 
-                contents of the .html file. It can also be utlized by screen readers and other special ways
-                that makes the accessibility easier.
-            </li>
-            <li>
-                Tags are used to indicate which part of your file is the header, an image, a link, etc... 
-                These are called elements.  You need to mark the start and end of each element.
-            </li>
-            <li> <strong>Tag syntax vs Tag Semantics: </strong> Tag syntax includes using bracket, lcosing brackets etc. 
-            but Semantics are making the page esaily searchable and accessible by the reader. Is there a better tag that 
-        conveys the meaning I am trying to get across
-            </li>
-            <li> HTML is intendded to support many content types - images, videos, text, etc.</li>
-            <li>With evolution, we learnt that content and style needs to be separated to maintain the standardization and accessibility. 
-                Content for HTML and CSS for styling.</li>
-            <li>When designers wanted to do soemthing, they wrote ugly codes to push the browser to do them. In order to 
-                eliminate this, new standards were developed to handle new requirements and force browsers to adopt new standards.
-            </li>
-            </ul>
-        </p>
-        <h3>What happens when you type a website on the browser and click enter?</h3>
-        <p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Class Notes</title>
+</head>
+<body>
+    <header>
+        <h1>HTML Class Notes</h1>
+        <p>Personal notes and examples from the Introduction to HTML5 course.</p>
+        <nav aria-label="Course notes">
+            <h2>Contents</h2>
             <ul>
-                <li><strong>Client / Server Relationship: </strong>Servers are basically machines ​that hold all the resources, ​and our hope is that they're ​always connected to the network. ​Clients are what we're using. ​</li>
-                <li> ​It's really common to use ​networks such as something called a LAN or a WAN. ​A LAN is a local area network. ​
-                    Sometimes you want to have something larger ​or a wide area network.
-                </li>
-                <li>
-                    A local area network is like your office building. ​A wide area network might be a university ​where you want to be able to share ​servers across multiple buildings. 
-                </li>
-                <li>
-                    The largest wide area network ​is, of course, the Internet. ​
-                </li>
-                <li>
-                     ​Now we get back to that question of, ​what happens when you type something into the URL? ​What you're doing is that you, the client, ​are requesting a web page and ​the server needs to respond with the appropriate files. ​When you type something in, ​this is called the URL. 
-                </li>
-                <li>
-                    Every URL has three parts:
-                    <ol>
-                        <li>the protocol: http, https, ftp - How you want to connect?</li>
-                        <li>the domain: ​which is the server; and then</li>
-                        <li>optionally, document - Most pages are made of up multiple files.</li>
-                    </ol> 
-                </li>
-                <li>
-                    The protocols that most people have seen, ​first one is HTTP, ​the hypertext transfer protocol. ​The second one, HTTPS, ​is the same idea, ​only now we're having a more secure protocol. ​If you're ever connecting to ​a bank or any place where you're putting in passwords, ​make sure that the first thing you ​see in that URL is HTTPS.
-                </li>
-                <li>
-                    The third one is called the file transfer protocol, ​and it's a little bit different. ​When you see HTTP, ​it's expecting that you're going to ​give back and forth HTML5 code. With FTP, it could be any type of file.
-                </li>
-                <li>
-                    <strong>Top Level Domain Names (.edu, .com, .lu): </strong>These are defined by ICAAN. Their job is to go in and decide which types ​of organizations qualify for different domains.
-                </li>
-                <li>
-                    <strong>Domain Names(Google.com, umich.edu): </strong>A domain name is the human-readable address for a website or email service (like mozilla.org) that translates into a numeric IP address behind the scenes
-                </li>
-                <li>
-                    <strong>Internet Protocol V6 (IPv6): </strong>is the communication protocol that identifies computers on a network.
-                </li>
-                <li>
-                    Every computer has a unique IP address <em>xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx</em> where 'x' can have 16 different values. <strong><em>These can represent over 300 trillion unique combinations.</em></strong>
-                </li>
-                <li>
-                    Luckily for us, we don't have to remember this long address, we can remember the domain names and the <strong>DNS (Domain Name Server)</strong> will lookup the IP address based on the URL you type in. 
-                </li>
-                <li>
-                    <strong>Documents: </strong>URLs can specify a specific document with slashes.Example - https://www.google.com/maps. If we don't put a document, then it returns the default document. Usually iti s called <strong>index.html</strong>.
-                </li>
-                <li>
-                    <strong><em>The Request:</em></strong> Once the IP address is determined by DNS,the browser creates an <em>HTTP request</em>. <strong>Lots of hidden information in this request - <em>header, cookies, form data, etc.</em></strong>
-                </li>
-                <li>
-                    <strong>IMPORTANT: </strong> <em>The server returns <strong>files</strong> and not webpages</em>. It is upto the browser what to do with those files.
-                </li>
-                <li>
-                    If the server can't fulfill the request, it will send back files with error codes: 404 (file not found), 500 (server is down), etc.
-                </li>
-                <li>
-                    When people (including myself) refer to a web page it is often more than just a single html file. So don't ever forget that any page can be made up of multiple files. In this course we will focus on single files.
-                </li>
-                <li>
-                    <strong><em>It is rare that a single file is ever returned but it is possible. If you want to see the files that are returned, you can use the Inspect Element tool in Chrome or the developer tools from other browsers.</em></strong>
-                </li>
-                <li>
-                    Remember ther eis a difference between <strong><em>file and documents</em></strong> here.
-                </li>
-            
-            
+                <li><a href="#week-1">Week 1: Introduction to HTML5</a></li>
+                <li><a href="#week-2">Week 2: Structure of a Web Page</a></li>
+                <li><a href="#acronyms">Acronyms</a></li>
             </ul>
-        </p>
-        <h3>Tools and Tips</h3>
-        <h4>Different Browsers</h4>
-        
-        <p>
-            Alwasy test your site in different browsers.
-            <ul>Comparison of Browsers: https://www.techradar.com/best/browser</ul>
-        </p>
-        <h3>Other Notes</h3>
-        <p>
-            <ol>
-                <li>
-                    Decide on naming conventions:
-                    <ul>
-                        <li>
-                            dash-names; Vishnu-Narayanan-Resume
-                        </li>
-                        <li>
-                            CamelCase; VishnuNarayananResume
-                        </li>
-                    </ul>                    
-                </li>
-                <li>
-                    No Spaces, Consistent Capitalization
-                </li>
-                <li>
-                    When we open a blank .html file in VS Code, just type: ! and then press tab. It gives a starter code.
-                </li>
-                <li>
-                    <strong>When I open a .html file in my laptop, we use <strong><em>"file"</em></strong> protocol.</strong>
-                </li>
-                <li>
-                    <strong>Liver Server Extension in VS Code:</strong> Will let you see the changes you make live in the server, Click on 'Go live option at the bottom of the VS code.'
-                </li>
-            </ol>
-        </p>
+        </nav>
+    </header>
 
-        <h2>Week 2: Structure of a Web Page</h2>
-        <h3>Resource(s):</h3>
-        <ol>
-            <li>https://learn.shayhowe.com/html-css/getting-to-know-html/</li>
-        </ol>
-        <h3>Semantics</h3>
-        <p>
-            <ul>
-                <li>
-                    In order to start building websites, we need to learn a little about which HTML elements are best used to display different types of content. It’s also important to understand how elements are visually displayed on a web page, as well as what different elements mean semantically.
-                </li>
-                <li>
-                    <strong>So what exactly are semantics? </strong>Semantics within HTML is the practice of giving content on the page meaning and structure by using the proper element. Semantic code describes the value of content on a page, regardless of the style or appearance of that content. There are several benefits to using semantic elements, including enabling computers, screen readers, search engines, and other devices to adequately read and understand the content on a web page. Additionally, semantic HTML is easier to manage and work with, as it shows clearly what each piece of content is about.
-                </li>
-                <li>
-                    Before we do that, though, let’s look at two elements— <strong>"div"s and "span"s </strong>(I have removed the angle brackets)—that actually don’t hold any semantic value. They exist for styling purposes only.
-                </li>
-            </ul>
-        </p>
-        <h3>Document Object Model (DOM)</h3>
-        <p>
-            <ul>
-                <li>
-                    Let's talk about writing clean code. Being able to create web pages that can work on as many browsers and devices similarly.
-                </li>
-                <li>
-                    <strong>Basis HTM5's basis, any new feature should be based on HTML, CSS, the DOM, and JavaScript</strong>. DOM provides common tree-like structure that all pages should follow.
-                </li>
-                <li><img src="Picture2.png" alt = "Tree structure and DOM"></li>
-                <li>
-                    <strong>Every tree has 3 parts:</strong> 
+    <main>
+        <section id="week-1">
+            <h2>Week 1: Introduction to HTML5</h2>
+
+            <section id="week-1-resources">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="https://learn.shayhowe.com/html-css/">Learn to Code HTML &amp; CSS — Shay Howe</a></li>
+                    <li><a href="https://www.w3schools.com/html/">W3Schools HTML Tutorial</a></li>
+                    <li>Lecture HTML codes: HTML files discussed in the lecture videos.</li>
+                </ul>
+            </section>
+
+            <section id="html-introduction">
+                <h3>Lesson Notes: What Is HTML?</h3>
+                <p><strong>HTML</strong> stands for <strong>HyperText Markup Language</strong>.</p>
+                <ul>
+                    <li>Markup languages are different from programming languages. Programming languages use logic, while markup languages use tags to annotate and structure documents.</li>
+                    <li><code>.html</code> files are opened in browsers. Browsers interpret the contents of an HTML file and present them to users. HTML can also be interpreted by screen readers and other assistive technologies, helping make content more accessible.</li>
+                    <li>Tags indicate what different parts of a file represent, such as a heading, image or link. Tags combine to form elements. Most elements have an opening tag and a closing tag.</li>
+                    <li><strong>Tag syntax vs. tag semantics:</strong> Syntax is the way tags are written, including angle brackets and closing tags. Semantics is the meaning conveyed by an element. Ask: is there a more appropriate element that communicates the meaning I am trying to express and makes the page easier to understand, search and access?</li>
+                    <li>HTML is intended to support many content types, including images, videos and text.</li>
+                    <li>Content and presentation should be separated to support consistency and accessibility: HTML provides the content and structure, while CSS is used for styling.</li>
+                    <li>As web-design requirements evolved, new standards were developed to provide better ways to achieve common tasks and encourage browsers to support those standards.</li>
+                </ul>
+            </section>
+
+            <section id="how-the-web-works">
+                <h3>What Happens When You Type a Website Address in the Browser and Press Enter?</h3>
+                <figure>
+                    <img width="50%" src="images/browser-request-response-process.webp" alt="Diagram showing the browser looking up a domain through DNS, sending an HTTP request, receiving a response and rendering the page.">
+                    <figcaption>The request-and-response process when a browser loads a website.</figcaption>
+                </figure>
+                <ul>
+                    <li><strong>Client/server relationship:</strong> Servers are machines that hold resources and are generally connected to a network. Clients are the devices or applications we use to request those resources.</li>
+                    <li>Networks are commonly described as LANs or WANs. A <strong>LAN (Local Area Network)</strong> covers a local area. A <strong>WAN (Wide Area Network)</strong> covers a larger area.</li>
+                    <li>A local area network might connect devices within an office building. A wide area network might connect servers across multiple buildings at a university.</li>
+                    <li>The Internet is the largest example of a wide-area network.</li>
+                    <li>When you enter a URL, your browser, acting as the client, requests resources from a server. The server responds with the requested files.</li>
+                    <li>Every URL can include these parts:
+                        <ol>
+                            <li><strong>Protocol:</strong> for example, HTTP, HTTPS or FTP. It indicates how the resource is to be accessed.</li>
+                            <li><strong>Domain:</strong> the human-readable name used to identify the server or website.</li>
+                            <li><strong>Document or path:</strong> an optional path identifying a particular resource. Most web pages are made up of multiple files.</li>
+                        </ol>
+                    </li>
+                    <li><strong>HTTP</strong> stands for Hypertext Transfer Protocol. <strong>HTTPS</strong> is HTTP secured using encryption. When entering passwords or other sensitive information, check that the site uses HTTPS.</li>
+                    <li><strong>FTP</strong> stands for File Transfer Protocol. Unlike HTTP, which is commonly used to transfer web resources, FTP can be used to transfer different kinds of files.</li>
+                    <li><strong>Top-level domain names</strong> include endings such as <code>.edu</code>, <code>.com</code> and <code>.lu</code>. The original note refers to ICANN in connection with domain-name coordination and policies.</li>
+                    <li><strong>Domain names</strong> such as <code>google.com</code> and <code>umich.edu</code> are human-readable addresses for websites or services. They are associated with numeric IP addresses behind the scenes.</li>
+                    <li><strong>Internet Protocol version 6 (IPv6)</strong> is a communication protocol that provides addresses for devices on a network.</li>
+                    <li>An IPv6 address is commonly written as eight groups of hexadecimal characters, for example <code>xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx</code>. Each hexadecimal character can represent 16 possible values. IPv6 provides an extremely large address space.</li>
+                    <li>We do not have to remember numeric IP addresses. The <strong>Domain Name System (DNS)</strong> looks up the IP address associated with the domain name you enter.</li>
+                    <li><strong>Documents and paths:</strong> URLs can specify a particular resource using a path. For example, <code>https://www.google.com/maps</code> identifies the Maps path. If no particular document is specified, the server may return a default document, often named <code>index.html</code>.</li>
+                    <li><strong>The request:</strong> after the domain has been resolved, the browser sends an HTTP request. The request can contain information such as headers, cookies and form data.</li>
+                    <li><strong>Important:</strong> the server sends responses containing resources/files; the browser interprets those resources and renders the page.</li>
+                    <li>If the server cannot fulfil a request, it may return an HTTP error status. For example, <code>404</code> means the requested resource was not found, and <code>500</code> indicates an internal server error.</li>
+                    <li>A web page is often made up of more than one HTML file. It can include multiple files, such as images and other supporting resources. In this course, we will focus on individual files.</li>
+                    <li>A response containing only one file is possible, although pages commonly require multiple resources. To inspect resources loaded by a page, use the browser's developer tools. The Elements panel shows the page's DOM; the Network panel shows network requests and responses.</li>
+                    <li>Remember that a file and a document are not necessarily the same thing.</li>
+                </ul>
+            </section>
+
+            <section id="week-1-tools">
+                <h3>Tools and Tips</h3>
+                <section>
+                    <h4>Different Browsers</h4>
+                    <p>Always test your site in different browsers.</p>
+                    <p>Browser comparison: <a href="https://www.techradar.com/best/browser">TechRadar — Best Browsers</a>.</p>
+                </section>
+                <section>
+                    <h4>Other Notes</h4>
                     <ol>
-                        <li>
-                            <strong>Doctype: </strong>version of the HTML that you will be using. We just have to say "!DOCTYPE html" (inside the angle brackets.)
-                        </li>
-                        <li>
-                            <strong>Head: </strong> metadata. Additional Information by the browsers: 
+                        <li>Decide on naming conventions:
                             <ul>
-                                <li>Meta data - langauge, title</li>
-                                <li>Supporting files - JavaScript files, CSS Styling files, Add-ons</li>
-                                <li>Note: Other than title (on the tab), no other metadata is displayed on the web page.</li>
+                                <li>Dash-separated names: <code>Vishnu-Narayanan-Resume</code>.</li>
+                                <li>CamelCase: <code>VishnuNarayananResume</code>.</li>
                             </ul>
                         </li>
-                        <li>
-                            <strong>Body: </strong> Mostly displayable content + additional metadata. This is the bulk of your page. <strong>It is important to write this in a well-formatted (TREE-LIKE) manner.</strong>
-                        </li>
+                        <li>Avoid spaces in file names and use capitalization consistently.</li>
+                        <li>In VS Code, when you open a blank <code>.html</code> file, type <code>!</code> and press Tab or Enter to insert an HTML starter template (depending on the editor settings).</li>
+                        <li>When I open an HTML file directly on my laptop, the browser uses the <code>file:</code> protocol.</li>
+                        <li><strong>Live Server extension in VS Code:</strong> this extension serves the page locally and refreshes it as you make changes. Use the “Go Live” option at the bottom of VS Code.</li>
                     </ol>
-                </li>
-                <li>
-                    In order to validate your code whether it is clean or not in all the browsers because browsers really help us in making them look good <strong>by correcting the ERRORS themselves</strong>. You can do it in validator.w3.org.
-                </li>
-            </ul>
-        </p>
-        <h3>
-            Other HTML Elements
-        </h3>
-        <p>
-            <ol>
-                <li>
-                    <strong>Links: </strong> <a href = "https://www.w3schools.com/html/html_basic.asp"> Reference Hyperlinked</a> The link's destination is specified in the href attribute. Attributes are used to provide additional information about HTML elements.
-                </li>
-                <li>
-                    <strong>Images: </strong><img src = "Picture3.png" alt="Code for entering images in html">
-                </li>
-                <li>
-                    View HTML Source Code: Click CTRL + U in an HTML page, or right-click on the page and select "View Page Source". This will open a new tab containing the HTML source code of the page.
-                </li>
-                <li>
-                    <strong> "header" vs. "head" vs. "h1" through "h6" Elements: </strong> It is easy to confuse the <header> element with the <head> element or the heading elements, <h1> through <h6>. They all have different semantic meanings and should be used according to their meanings. For reference…
+                </section>
+            </section>
+        </section>
 
-                    The <header> element is a structural element that outlines the heading of a segment of a page. It falls within the <body> element.
+        <section id="week-2">
+            <h2>Week 2: Structure of a Web Page</h2>
 
-                    The <head> element is not displayed on a page and is used to outline metadata, including the document title, and links to external files. It falls directly within the <html> element.
+            <section id="week-2-resources">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="https://learn.shayhowe.com/html-css/getting-to-know-html/">Getting to Know HTML — Shay Howe</a></li>
+                </ul>
+            </section>
 
-                    Heading elements, <h1> through <h6>, are used to designate multiple levels of text headings throughout a page.
-                </li>
-                <li>
-                    Navigation
-The <nav> element identifies a section of major navigational links on a page. The <nav> element should be reserved for primary navigation sections only, such as global navigation, a table of contents, previous/next links, or other noteworthy groups of navigational links.
+            <section id="semantics">
+                <h3>Semantics</h3>
+                <ul>
+                    <li>To build websites, we need to understand which HTML elements are appropriate for different types of content. It is also important to understand how elements are visually displayed and what they mean semantically.</li>
+                    <li><strong>What are semantics?</strong> Semantics in HTML is the practice of giving content meaning and structure by using appropriate elements. Semantic code describes the purpose of content, regardless of its visual appearance. Semantic elements help computers, screen readers, search engines and other devices understand the content of a web page. Semantic HTML is also easier to manage because the purpose of each part is clearer.</li>
+                    <li>The <code>div</code> and <code>span</code> elements do not have specific semantic meaning by themselves. They are generic containers, often used when no more appropriate semantic element applies.</li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/choosing-html-tags.webp" alt="Slide comparing generic HTML elements such as p and div with semantic elements such as header, nav, footer and figure.">
+                    <figcaption>Choosing generic or semantic HTML elements.</figcaption>
+                </figure>
+            </section>
 
-Most commonly, links included within the <nav> element will link to other pages within the same website or to parts of the same web page. Miscellaneous one-off links should not be wrapped within the "<nav" element; they should use the anchor element, <a>, and the anchor element alone.
-                </li>
-            </ol>
-            
-        </p>
-        
-        <h3>Acronyms: </h3>
+            <section id="dom">
+                <h3>Document Object Model (DOM)</h3>
+                <ul>
+                    <li>Writing clean code helps create web pages that work consistently across as many browsers and devices as possible.</li>
+                    <li>The course introduces HTML, CSS, the DOM and JavaScript as the core technologies used to build web pages. The DOM provides a common tree-like representation of a page.</li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/dom-tree-structure.webp" alt="Tree diagram showing an HTML document, its root html element, head and body elements, and nested child elements and attributes.">
+                    <figcaption>A simplified tree representation of the Document Object Model.</figcaption>
+                </figure>
+                <p>The document structure has three important parts:</p>
+                <ol>
+                    <li><strong>Doctype:</strong> the document type declaration tells the browser which HTML standard to use. For modern HTML, write <code>&lt;!DOCTYPE html&gt;</code>.</li>
+                    <li><strong>Head:</strong> contains metadata and supporting information for the browser:
+                        <ul>
+                            <li>Metadata, such as the document language and title.</li>
+                            <li>References to supporting resources, such as CSS files, scripts and icons.</li>
+                            <li>Except for the document title shown in the browser tab, most head metadata is not displayed as page content.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Body:</strong> contains the page's main visible content and structure. This is the bulk of the page, and it should be organized in a clear, tree-like manner.</li>
+                </ol>
+                <p>To validate HTML, use the <a href="https://validator.w3.org/">W3C Markup Validation Service</a>. Browsers may try to recover from HTML errors, so a page appearing to work does not necessarily mean its code is valid.</p>
+            </section>
+
+            <section id="other-html-elements">
+                <h3>Other HTML Elements</h3>
+                <ol>
+                    <li><strong>Links:</strong> the destination of a link is specified with the <code>href</code> attribute. Attributes provide additional information about HTML elements. See the <a href="https://www.w3schools.com/html/html_basic.asp">W3Schools HTML basics reference</a>.</li>
+                    <li><strong>Images:</strong> the image element uses the <code>src</code> attribute to identify the image file and the <code>alt</code> attribute to provide text alternatives.</li>
+                    <li><strong>View HTML source code:</strong> press Ctrl+U on a page, or right-click and select “View Page Source”. This opens a view of the HTML source in a new tab.</li>
+                    <li><strong><code>header</code> vs. <code>head</code> vs. <code>h1</code> through <code>h6</code>:</strong> these elements have different meanings:
+                        <ul>
+                            <li>The <code>header</code> element is a structural element for introductory or navigational content associated with a page or section. It appears within the <code>body</code>.</li>
+                            <li>The <code>head</code> element is not page content. It contains metadata, the document title and references to supporting resources. It is a child of the <code>html</code> element.</li>
+                            <li>Heading elements, <code>h1</code> through <code>h6</code>, represent headings at different levels in the page structure.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Navigation:</strong> the <code>nav</code> element identifies a section containing major navigation links. It is suitable for primary navigation, a table of contents, previous/next links or other important groups of navigation links.
+                        <p>Links inside <code>nav</code> commonly lead to other pages on the same website or to sections of the current page. Miscellaneous one-off links do not need to be wrapped in <code>nav</code>; they can use the <code>a</code> element alone.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <section id="tags-syntax-semantics">
+                <h3>HTML5 Elements: Tags, Syntax, Semantics and Templates</h3>
+                <ul>
+                    <li><strong>HTML tags and syntax:</strong> in <code>&lt;h1&gt;</code>, the <code>h1</code> inside the angle brackets is the opening tag. <code>&lt;/h1&gt;</code> is the closing tag.</li>
+                    <li><strong>Void elements:</strong> some elements do not have closing tags or contain content. The image element is an example: <code>&lt;img src="xyz.gif" alt="Description"&gt;</code>. It is often called a self-closing tag in introductory material, although in HTML it is more accurately described as a void element.</li>
+                    <li>Attributes include <code>src</code>, <code>href</code> and many others.</li>
+                    <li><strong>Display:</strong> two common display categories are block and inline:
+                        <ul>
+                            <li><strong>Block:</strong> a block-level element normally starts on a new line and occupies the available width of its containing block. Examples include headings, paragraphs and <code>div</code>.</li>
+                            <li><strong>Inline:</strong> an inline element flows within surrounding text and takes up only the space it needs. Examples include <code>span</code> and <code>a</code>.</li>
+                        </ul>
+                    </li>
+                    <li>Headings, paragraphs and <code>div</code> elements are block-level by default. A <code>div</code> is a generic container that can group related content, but it does not communicate a specific semantic meaning.</li>
+                    <li>Do not put paragraphs inside other paragraphs or heading elements inside paragraphs. Use elements according to their content model and meaning.</li>
+                    <li><strong>Line breaks (<code>br</code>):</strong> the <code>br</code> element creates a line break. Extra line breaks and spaces in the source code are generally collapsed by the browser and do not automatically create additional visible lines.</li>
+                    <li>Attributes are written in the opening tag and commonly use name-value pairs. They provide additional information about an element.</li>
+                    <li><strong>Images:</strong> the <code>img</code> element is an inline element by default and commonly uses these attributes:
+                        <ul>
+                            <li><code>src="logo.png"</code>: identifies the image file.</li>
+                            <li><code>alt="Company logo"</code>: provides alternative text for users who cannot see the image and when the image cannot be displayed.</li>
+                            <li><code>title="Apple.com"</code>: may provide advisory information, often shown as a tooltip on hover.</li>
+                            <li><code>class="thumbnail"</code>: assigns a class name that can be used to identify or group elements. Styling is normally applied through CSS.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Other common attributes:</strong>
+                        <ul>
+                            <li><code>class</code>: assigns one or more class names to elements.</li>
+                            <li><code>id</code>: identifies a unique element in the document and can be used as a link target.</li>
+                            <li><code>style</code>: specifies inline CSS presentation. Avoid it when keeping content and styling separate.</li>
+                            <li><code>accesskey</code>: defines a keyboard shortcut for an element; browser and operating-system behavior can vary.</li>
+                            <li><code>tabindex</code>: affects whether an element can receive keyboard focus and its position in sequential keyboard navigation. Use it carefully.</li>
+                        </ul>
+                    </li>
+                    <li><strong>What if I want to display angle brackets and other special characters on a web page?</strong> HTML provides character references, also called entities.
+                        <figure>
+                            <img width="50%" src="images/html-special-entities.webp" alt="Reference table showing HTML character entities for less-than, greater-than, copyright, non-breaking space, cent and ampersand characters.">
+                            <figcaption>Examples of HTML character entities.</figcaption>
+                        </figure>
+                    </li>
+                    <li><strong>HTML cheat sheets:</strong>
+                        <ul>
+                            <li><a href="https://www.wpkube.com/html5-cheat-sheet/">HTML tags and attributes cheat sheet — WP Kube</a></li>
+                            <li><a href="https://htmlcheatsheet.com/">HTML Cheat Sheet</a></li>
+                            <li><a href="https://www.w3schools.com/html/html5_semantic_elements.asp">Semantic and non-semantic HTML elements — W3Schools</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/block-tags-overview.webp" alt="Slide listing block HTML elements, including article, aside, section, main, hr, address, blockquote, details and summary.">
+                    <figcaption>Examples of block-level HTML elements.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/common-block-tags-example.webp" alt="Browser example demonstrating the hr, address, blockquote and details elements.">
+                    <figcaption>Examples of common block elements in a browser.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/inline-tags-overview.webp" alt="Slide listing inline HTML elements: span, cite, abbr, time, code, sub and sup.">
+                    <figcaption>Examples of inline HTML elements.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/inline-tags-example.webp" alt="Browser examples of cite, abbr and time elements, including an abbreviation and event times.">
+                    <figcaption>Examples of cite, abbr and time elements.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/inline-tags-example-continued.webp" alt="Browser examples of the time, code, sub and sup elements.">
+                    <figcaption>Examples of time, code, subscript and superscript elements.</figcaption>
+                </figure>
+            </section>
+
+            <section id="page-structure">
+                <h3>How to Structure Your Web Page</h3>
+                <ol>
+                    <li><strong>Header element (<code>&lt;header&gt;</code>):</strong> a group of introductory or navigational aids, such as a title and navigation links.
+                        <figure>
+                            <img width="50%" src="images/header-and-heading-tags.webp" alt="Code example showing a header element containing an h1 page title and an h2 author heading.">
+                            <figcaption>Example of a header element containing headings.</figcaption>
+                        </figure>
+                    </li>
+                    <li>The <code>head</code> element contains metadata, while the <code>header</code> element contains introductory or navigational content in the body.</li>
+                    <li><strong>Navigation element (<code>&lt;nav&gt;</code>):</strong> a section of a page that links to other pages or to parts within the current page, like the index of a notebook. It is not simply a place for any external link to a site such as Facebook or Google.
+                        <figure>
+                            <img width="50%" src="images/nav-element-example.webp" alt="Code example showing a nav element containing a list of links to overview, history and development sections.">
+                            <figcaption>Example of a navigation element containing internal links.</figcaption>
+                        </figure>
+                    </li>
+                    <li>Navigation elements are often placed inside a header element.</li>
+                    <li><strong>Footer element (<code>&lt;footer&gt;</code>):</strong> a section that can contain information such as copyright details, related documents and social-media links.
+                        <figure>
+                            <img width="50%" src="images/footer-element-example.webp" alt="Code example showing a footer with a copyright notice and a link to an HTML5 introduction.">
+                            <figcaption>Example of a footer element.</figcaption>
+                        </figure>
+                    </li>
+                    <li><strong>Figure element (<code>&lt;figure&gt;</code>):</strong> provides a semantic container for self-contained content, such as an image, diagram, code example or other illustration. A figure can include a caption using <code>figcaption</code>.
+                        <figure>
+                            <img width="50%" src="images/figure-and-figcaption-example.webp" alt="Code example showing a figure element containing an image and a figcaption describing a sunset over Lake Erie.">
+                            <figcaption>Example of figure and figcaption elements.</figcaption>
+                        </figure>
+                        <p>This example uses the <code>figure</code> element to group an image with its caption, rather than using an image element alone.</p>
+                    </li>
+                    <li><code>&amp;nbsp;</code> stands for non-breaking space. It inserts a space that prevents the browser from breaking a line at that position.</li>
+                    <li><strong>Other HTML elements and categories mentioned in the course:</strong>
+                        <ul>
+                            <li>Structural elements: <code>article</code>, <code>aside</code>, <code>main</code>, <code>summary</code> and <code>section</code>.</li>
+                            <li>Form-related elements: <code>datalist</code>, <code>output</code> and the historically mentioned <code>keygen</code> element.</li>
+                            <li>Input types: <code>color</code>, <code>date</code>, <code>email</code> and <code>list</code>.</li>
+                            <li>Graphics elements: <code>canvas</code> and <code>svg</code>.</li>
+                            <li>Media elements: <code>audio</code>, <code>embed</code>, <code>source</code>, <code>track</code> and <code>video</code>.</li>
+                        </ul>
+                    </li>
+                </ol>
+                <article>
+                    <p>The age of relying on <code>div</code> for every container is ending; semantic tags help guide users and assistive technologies to information on your page.</p>
+                </article>
+            </section>
+
+            <section id="code-placement">
+                <h3>Code Placement and Folder Structure</h3>
+                <p>When writing code, it is important to develop good habits for organizing files. While there are no universal rules about where every file must go, there are conventions. Conventions are suggestions that many programmers follow so other programmers can quickly and easily understand their projects.</p>
+                <p>A common organization is to have one main folder containing the HTML files, with subfolders (folders inside the main folder) for image files and other resources.</p>
+                <p>The example below shows a main folder named <code>WD4E</code>, containing an HTML file named <code>index.html</code> and a folder named <code>images</code>.</p>
+                <figure>
+                    <img width="50%" src="images/code-folder-structure.webp" alt="File-browser screenshot showing a WD4E folder with an images folder and an index.html file.">
+                    <figcaption>Example folder structure for an HTML project.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/code-placement-explanation.webp" alt="Written explanation showing how index.html references an image inside the images folder using images slash bacon dot jpg.">
+                    <figcaption>Use a relative path such as <code>images/bacon.jpg</code> to reference an image in the images folder.</figcaption>
+                </figure>
+                <p>File and folder names must match the paths in your HTML. On some systems, capitalization matters, so <code>images</code> and <code>Images</code> may be treated as different folder names.</p>
+            </section>
+
+            <section id="emojis-icons-favicons">
+                <h3>Emojis, Icons and Favicons</h3>
+                <section>
+                    <h4>Emojis and Icons</h4>
+                    <ul>
+                        <li>A description of an emoji can be read by a screen reader, but an icon may not have an accessible name automatically.</li>
+                        <li>Icons are not necessarily image elements, so they cannot use the <code>alt</code> attribute.</li>
+                        <li>Instead, an icon can use an accessible name such as <code>aria-label</code>.</li>
+                    </ul>
+                    <figure>
+                        <img width="50%" src="images/emojis-and-icons-accessibility.webp" alt="Slide explaining that emoji descriptions may be read by screen readers and that icon elements can use aria-label, with an example for a Pinterest icon.">
+                        <figcaption>Providing an accessible name for an icon.</figcaption>
+                    </figure>
+                </section>
+                <section>
+                    <h4>Favicons</h4>
+                    <ul>
+                        <li>A favicon is a small image, logo or icon displayed next to the page title in the browser tab or in other browser interfaces.</li>
+                        <li>A favicon is referenced in the <code>head</code> section of the HTML document.</li>
+                    </ul>
+                    <figure>
+                        <img width="50%" src="images/favicons-example.webp" alt="Slide showing a browser tab with a favicon and a link element using rel icon to reference a PNG file.">
+                        <figcaption>Example of a favicon link in the document head.</figcaption>
+                    </figure>
+                    <pre><code>&lt;link rel="icon" type="image/png" href="images/wd4elogo.png"&gt;</code></pre>
+                </section>
+            </section>
+
+            <section id="useful-tags">
+                <h3>Useful Tags and Elements That Need More Information</h3>
+                <figure>
+                    <img width="50%" src="images/special-html-tags-overview.webp" alt="Slide listing button, meter, progress, iframe, bdo with dir, and map with area elements.">
+                    <figcaption>Examples of HTML elements that have additional attributes or usage requirements.</figcaption>
+                </figure>
+                <ul>
+                    <li><strong><code>button</code>:</strong> creates a button. A button needs an appropriate purpose and, when it is intended to perform an action, behavior supplied by the surrounding application.</li>
+                    <li><strong><code>meter</code>:</strong> represents a scalar measurement within a known range, such as a test score.</li>
+                    <li><strong><code>progress</code>:</strong> represents the progress of a task, often toward completion.</li>
+                    <li><strong><code>iframe</code>:</strong> embeds another HTML page or document within the current page. Browser support and display can vary, and dimensions can be specified with HTML attributes.</li>
+                    <li><strong><code>bdo</code>:</strong> bidirectional text override. Its <code>dir</code> attribute can be set to <code>ltr</code> (left to right) or <code>rtl</code> (right to left) to override the text direction.
+                        <figure>
+                            <img width="50%" src="images/bdo-bidirectional-text-example.webp" alt="Example of the bdo element demonstrating text direction override from left to right and right to left.">
+                            <figcaption>Example of bidirectional text override using <code>bdo</code>.</figcaption>
+                        </figure>
+                    </li>
+                    <li><strong><code>map</code> and <code>area</code>:</strong> can define clickable regions within an image map. The regions are described with <code>area</code> elements and can link to destinations.</li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/special-html-tags-example.webp" alt="Browser examples showing button, meter, progress and iframe elements.">
+                    <figcaption>Examples of button, meter, progress and iframe elements in a browser.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/meter-and-progress-code-example.webp" alt="HTML code example using meter elements with min, max and value attributes, followed by a progress section.">
+                    <figcaption>Example code for meter values.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/progress-and-iframe-example.webp" alt="Browser example showing a progress bar and an embedded page displayed using an iframe.">
+                    <figcaption>Examples of progress and iframe elements.</figcaption>
+                </figure>
+            </section>
+
+            <section id="hyperlinks">
+                <h3>Hyperlinks</h3>
+                <ul>
+                    <li>Links are what make the web a web. The interconnected nature of web pages contributes to the information that search engines can discover.</li>
+                    <li>The <code>a</code> in <code>&lt;a&gt;</code> stands for anchor. The <code>href</code> attribute specifies the link destination. The content between the opening and closing anchor tags is the clickable content; it can be text or an image.</li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/using-an-image-as-a-link.webp" alt="Slide showing an anchor element that wraps an image, making the image a clickable link.">
+                    <figcaption>An image can be used as the clickable content of a link.</figcaption>
+                </figure>
+                <h4>Types of Links</h4>
+                <ol>
+                    <li><strong>Absolute links:</strong> the <code>href</code> attribute contains a fully formed URL.
+                        <figure>
+                            <img width="50%" src="images/absolute-link-example.webp" alt="Anchor element example showing a complete website URL in the href attribute and Web Design as the clickable text.">
+                            <figcaption>Example of an absolute URL in an anchor element.</figcaption>
+                        </figure>
+                    </li>
+                    <li><strong>Relative links:</strong> the <code>href</code> attribute points to another local page or resource using a path relative to the current document.
+                        <figure>
+                            <img width="50%" src="images/relative-link-examples.webp" alt="Examples of relative links to a page in the same folder, a page in a docs folder, and an internal section using a fragment identifier.">
+                            <figcaption>Examples of relative paths and an internal fragment link.</figcaption>
+                        </figure>
+                    </li>
+                    <li><strong>Internal links:</strong> use a fragment identifier beginning with <code>#</code> to link to an element with a matching <code>id</code> in the same document, for example <code>href="#history"</code>.</li>
+                    <li><strong>Graphical links:</strong> use an image as the clickable content inside an anchor element.</li>
+                </ol>
+
+                <h4>Anchor Targets</h4>
+                <p>Sometimes a link should open in the same browsing context, and sometimes it should open in a new tab or window. The <code>target</code> attribute controls where the linked resource is opened.</p>
+                <ul>
+                    <li><code>_self</code>: the default; opens in the current browsing context.</li>
+                    <li><code>_blank</code>: opens in a new tab or window.</li>
+                    <li><code>_top</code>: opens in the top-level browsing context.</li>
+                    <li><code>_parent</code>: opens in the parent browsing context.</li>
+                </ul>
+                <figure>
+                    <img width="50%" src="images/anchor-targets.webp" alt="Slide listing anchor target values self, blank, top and parent, with brief explanations.">
+                    <figcaption>Common values of the anchor target attribute.</figcaption>
+                </figure>
+                <ul>
+                    <li>Use the <code>#</code> character to create a fragment link to an element ID in the page.</li>
+                    <li>Further study: <a href="https://www.w3schools.com/html/html_links.asp" target="_blank" rel="noopener noreferrer">W3Schools — HTML Links</a>.</li>
+                </ul>
+                <p>Examples of the different link concepts from the course:</p>
+                <figure>
+                    <img width="50%" src="images/1.png" alt="Course slide introducing generic and semantic HTML tags.">
+                    <figcaption>Example 1: choosing HTML tags.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/2.png" alt="Course slide introducing block-level HTML tags.">
+                    <figcaption>Example 2: block tags.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/3.png" alt="Browser examples of common block tags.">
+                    <figcaption>Example 3: common block tags.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/4.png" alt="Course slide listing inline HTML tags.">
+                    <figcaption>Example 4: inline tags.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/5.png" alt="Browser examples of cite, abbr and time tags.">
+                    <figcaption>Example 5: inline tag examples.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/6.png" alt="Browser examples of time, code, subscript and superscript tags.">
+                    <figcaption>Example 6: inline tag examples continued.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/7.png" alt="Course slide listing button, meter, progress, iframe, bdo and map elements.">
+                    <figcaption>Example 7: special HTML tags.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/8.png" alt="Browser examples of button, meter, progress and iframe elements.">
+                    <figcaption>Example 8: special tag examples.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/9.png" alt="HTML code showing meter elements with minimum, maximum and value attributes.">
+                    <figcaption>Example 9: meter element code.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/10.png" alt="Browser display of a progress element and an iframe.">
+                    <figcaption>Example 10: progress and iframe.</figcaption>
+                </figure>
+                <figure>
+                    <img width="50%" src="images/11.png" alt="Example of bdo text direction override.">
+                    <figcaption>Example 11: bidirectional text.</figcaption>
+                </figure>
+            </section>
+
+            <section id="additional-learning-materials">
+                <h3>Additional Learning Materials</h3>
+                <ul>
+                    <li><a href="https://docs.google.com/document/d/1vaHMKaxvcrPpcptbSxWQMz1qD0Uv-CqVZOTMX9ilWNQ/edit?tab=t.0">Online reference material 1</a></li>
+                    <li><a href="https://docs.google.com/document/d/1VXcfZu3rHAcPThdSAN7w_vHDVoLGbHV9hih5yEsB6Fw/edit?tab=t.0#heading=h.egjf4e8llfnh">Online reference material 2</a></li>
+                </ul>
+            </section>
+        </section>
+
+        <section id="acronyms">
+            <h2>Acronyms</h2>
             <dl>
-                <dt>URL</dt><dd>Uniform Resource Locator</dd>
-                <dt>HTTP</dt><dd>Hyper Text Transfer Protocol</dd>
-                <dt>HTTPS</dt><dd>Safe Hyper Text Transfer Protocol</dd>
-                <dt>FTP</dt><dd>File Transfer Protocol</dd>
-                <dt>IP</dt><dd>Internet Protocol</dd>
-                <dt>DNS</dt><dd>Domain Name Server</dd>
+                <dt>URL</dt>
+                <dd>Uniform Resource Locator.</dd>
+                <dt>HTTP</dt>
+                <dd>Hypertext Transfer Protocol.</dd>
+                <dt>HTTPS</dt>
+                <dd>Hypertext Transfer Protocol Secure.</dd>
+                <dt>FTP</dt>
+                <dd>File Transfer Protocol.</dd>
+                <dt>IP</dt>
+                <dd>Internet Protocol.</dd>
+                <dt>DNS</dt>
+                <dd>Domain Name System.</dd>
+                <dt>IPv6</dt>
+                <dd>Internet Protocol version 6.</dd>
+                <dt>DOM</dt>
+                <dd>Document Object Model.</dd>
+                <dt>LAN</dt>
+                <dd>Local Area Network.</dd>
+                <dt>WAN</dt>
+                <dd>Wide Area Network.</dd>
             </dl>
-    </body>
+        </section>
+    </main>
+
+    <footer>
+        <p>End of current class notes.</p>
+    </footer>
+</body>
 </html>
